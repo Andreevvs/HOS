@@ -8,7 +8,7 @@ import urllib.error
 import urllib.request
 import json
 
-BOOK_PATH = "Сайт проекта HOS/Книга/Части/"
+BOOK_PATH = "08 — Книга/Главы/"
 DISPATCH_URL = "https://api.github.com/repos/Andreevvs/hos-web/actions/workflows/sync-book.yml/dispatches"
 
 

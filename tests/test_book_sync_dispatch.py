@@ -36,7 +36,7 @@ class DetectionTests(unittest.TestCase):
 
     def test_unrelated_and_adjacent_paths_do_not_dispatch(self):
         self.write("other.md", "changed")
-        self.write("Сайт проекта HOS/Книга/Части-другие/chapter.md", "outside")
+        self.write("08 — Книга/Главы-другие/chapter.md", "outside")
         self.assertFalse(book_changed(self.before, self.commit(), self.root))
 
     def test_add_modify_delete_and_rename_inside_book(self):
