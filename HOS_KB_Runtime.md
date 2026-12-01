@@ -1,13 +1,13 @@
 # HOS Runtime Knowledge Base
 Generated automatically from Canonical KB.
 Source branch: `main`
-Source commit SHA: `03c6034c992163776207a9f57c76c4d3a4988531`
-Build date: `2026-11-30`
+Source commit SHA: `cef829ad8b8802636d755765d17db04eb7275af4`
+Build date: `2026-12-01`
 Status: generated runtime representation; not an independent canonical version.
 Excluded: `99 — Архив/**`, `07 — Экспорт/**`, `00 — Аудит миграции v0.2.md`, `00 — Закрытие миграции legacy → KB v0.3.md`. Binary assets are listed but not embedded.
 Included Markdown documents: **194**. Non-text assets: **1**.
 ## Source manifest
-- `00 — Индекс HOS.md` — 7372 bytes
+- `00 — Индекс HOS.md` — 7547 bytes
 - `01 — Канон/Архитектура уровней развития.md` — 36162 bytes
 - `01 — Канон/Взрослые проявления уровней L0–L6.md` — 33147 bytes
 - `01 — Канон/Восприятие и интерпретация.md` — 18190 bytes
@@ -210,9 +210,9 @@ Included Markdown documents: **194**. Non-text assets: **1**.
 <!-- HOS_SOURCE_BEGIN -->
 SOURCE_PATH: 00 — Индекс HOS.md
 
-SOURCE_BLOB_SHA: 6acfaa5ce046bc3b10e258f1853d9e07267385f7
+SOURCE_BLOB_SHA: f08615518cee67f5b18717c5dcfba700e5735c93
 
-SOURCE_SIZE_BYTES: 7372
+SOURCE_SIZE_BYTES: 7547
 
 ---
 
@@ -289,6 +289,11 @@ SOURCE_SIZE_BYTES: 7372
 - [[Курс HOS Intro/04 — Эмоциональная открытость и упражнения]]
 - [[Курс HOS Intro/05 — Формат и сценарий уикенда]]
 - [[Курс HOS Intro/06 — Организация, безопасность и открытые вопросы]]
+
+## Книга
+
+- [[08 — Книга/README|Книга — раздел]]
+- [[08 — Книга/План книги v0.4 — веб-издание|План книги v0.4]]
 
 ## Рабочие разделы
 
