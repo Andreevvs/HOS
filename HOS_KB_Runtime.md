@@ -1,13 +1,13 @@
 # HOS Runtime Knowledge Base
 Generated automatically from Canonical KB.
 Source branch: `main`
-Source commit SHA: `d93b636bd47a355f1b2d00190b3761e5675d39fd`
+Source commit SHA: `7a707aeced2025d3fff4ab991433adcfff00ca58`
 Build date: `2026-12-14`
 Status: generated runtime representation; not an independent canonical version.
 Excluded: `99 — Архив/**`, `07 — Экспорт/**`, `00 — Аудит миграции v0.2.md`, `00 — Закрытие миграции legacy → KB v0.3.md`. Binary assets are listed but not embedded.
 Included Markdown documents: **207**. Non-text assets: **1**.
 ## Source manifest
-- `00 — Индекс HOS.md` — 8096 bytes
+- `00 — Индекс HOS.md` — 8298 bytes
 - `01 — Канон/Архитектура уровней развития.md` — 37739 bytes
 - `01 — Канон/Взрослые проявления уровней L0–L6.md` — 33147 bytes
 - `01 — Канон/Восприятие и интерпретация.md` — 18190 bytes
@@ -223,9 +223,9 @@ Included Markdown documents: **207**. Non-text assets: **1**.
 <!-- HOS_SOURCE_BEGIN -->
 SOURCE_PATH: 00 — Индекс HOS.md
 
-SOURCE_BLOB_SHA: fb2ef86b02c863f55998ab09583f4f7b229b8dfa
+SOURCE_BLOB_SHA: 0c8a531558aa80ba16e195522d0b104e718aef4e
 
-SOURCE_SIZE_BYTES: 8096
+SOURCE_SIZE_BYTES: 8298
 
 ---
 
@@ -264,6 +264,7 @@ SOURCE_SIZE_BYTES: 8096
 - [[01 — Канон/Голографичность]]
 - [[01 — Канон/ИНЬ-ЯН]]
 - [[01 — Канон/СУТ, ИУТ и их взаимодействие]]
+- [[01 — Канон/Фельдман — аттитюдный гедонизм и счастье HOS|Фельдман — теоретико-философское сопоставление с HOS]]
 - [[01 — Канон/Жизненные силы]]
 - [[01 — Канон/Игра]]
 - [[01 — Канон/Глоссарий]]
